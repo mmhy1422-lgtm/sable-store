@@ -1,0 +1,10 @@
+.copilot-azure/
+**/bin/
+**/obj/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/wwwroot/uploads/
+*.user
+*.suo
+.vs/
